@@ -1,1 +1,42 @@
-Hola mundo :D
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página de Bienvenida</title>
+
+  <!-- CDN de Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Colores personalizados -->
+  <style>
+    @layer utilities {
+      .bg-olivo { background-color: #556B2F; }   /* Verde olivo */
+      .text-olivo { color: #556B2F; }
+
+      .bg-azul-marino { background-color: #001f3f; } /* Azul marino */
+      .text-azul-marino { color: #001f3f; }
+    }
+  </style>
+</head>
+
+<body class="bg-black text-white min-h-screen flex items-center justify-center">
+
+  <div class="text-center space-y-6 px-6">
+
+    <h1 class="text-4xl font-bold text-olivo">
+      Bienvenido
+    </h1>
+
+    <p class="text-lg text-gray-300 max-w-md mx-auto">
+      Esta es una página minimalista diseñada con colores oscuros, verde olivo y azul marino.
+    </p>
+
+    <button class="px-6 py-2 rounded-lg bg-azul-marino hover:bg-olivo transition font-semibold">
+      Entrar
+    </button>
+
+  </div>
+
+</body>
+</html>
